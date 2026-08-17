@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff7f1">
+<title>For Mohit ♡ — A Milk & Mocha Birthday</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"></div>
+<div class="floating-hearts" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#home">M<span>♡</span>M</a>
+  <nav>
+    <a href="#story">Our Story</a><a href="#memories">Memories</a><a href="#letter">Letter</a><a href="#surprise">Surprise</a>
+  </nav>
+  <button class="music-btn" id="musicBtn" title="Play birthday song">♫ <span>Music</span></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-bears" aria-hidden="true"><span>🐻‍❄️</span><span>🤎</span></div>
+  <div class="hero-copy">
+    <p class="eyebrow">A tiny website made with a very big heart</p>
+    <h1>Happy Birthday,<br><em>Mohit</em> ♡</h1>
+    <p class="lead">From your favourite person, Aastha — with a little Milk & Mocha magic, a lot of memories, and an unreasonable amount of love.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#story">Start our story ✨</a>
+      <button class="btn ghost" id="heartBtn">Catch my heart ♥</button>
+    </div>
+  </div>
+  <div class="hero-photo card">
+    <img src="assets/photo-14.jpeg" alt="A birthday memory">
+    <div class="photo-note">you + me = my favourite place</div>
+  </div>
+  <div class="scroll-cue">scroll gently ↓</div>
+</section>
+
+<section id="story" class="section story">
+  <div class="section-head"><span>01</span><h2>Our little universe</h2><p>Somewhere between silly faces, adventures, family chaos and quiet moments, you became home.</p></div>
+  <div class="story-grid">
+    <article class="note pink"><div class="bear">🤎</div><h3>The silly us</h3><p>For every weird face, teasing moment, and “why are you like this?” that somehow makes me love you more.</p></article>
+    <article class="note cream"><div class="bear">🧸</div><h3>The safe us</h3><p>For the comfort of knowing I can be completely myself around you — messy, dramatic, sleepy and all.</p></article>
+    <article class="note rose"><div class="bear">💗</div><h3>The forever us</h3><p>For every trip still waiting, every birthday still coming, and every ordinary day I want beside you.</p></article>
+  </div>
+  <div class="catch-zone" id="catchZone">
+    <div class="big-bear">🐻</div>
+    <div><p class="eyebrow">interactive moment</p><h3>Catch the heart before it escapes!</h3><p>Tap the heart as it moves around. Because apparently even my love for you refuses to sit still.</p></div>
+    <button id="movingHeart" aria-label="Catch heart">♥</button>
+    <div class="score">Hearts caught: <b id="score">0</b></div>
+  </div>
+</section>
+
+<section id="memories" class="section memories">
+  <div class="section-head"><span>02</span><h2>Our memories, frame by frame</h2><p>Swipe, click, zoom — this part is made to feel like a tiny digital scrapbook.</p></div>
+  <div class="gallery" id="gallery">
+    <figure class="gallery-item large"><img src="assets/photo-01.jpeg" alt="Memory"><figcaption>When you caught my heart for real.</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/photo-04.jpeg" alt="Memory"><figcaption>Us being us.</figcaption></figure>
+    <figure class="gallery-item tall"><img src="assets/photo-06.jpeg" alt="Memory"><figcaption>Favourite face. Favourite person.</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/photo-07.jpeg" alt="Memory"><figcaption>Laughing is better with you.</figcaption></figure>
+    <figure class="gallery-item wide"><img src="assets/photo-08.jpeg" alt="Memory"><figcaption>Adventures with my favourite human.</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/photo-09.jpeg" alt="Memory"><figcaption>One more beautiful day.</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/photo-10.jpeg" alt="Memory"><figcaption>Chaos, but make it cute.</figcaption></figure>
+    <figure class="gallery-item wide"><img src="assets/photo-11.jpeg" alt="Memory"><figcaption>Somewhere beautiful, with you.</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/photo-13.jpeg" alt="Memory"><figcaption>Still choosing you.</figcaption></figure>
+  </div>
+</section>
+
+<section id="letter" class="section letter-section">
+  <div class="envelope" id="envelope">
+    <div class="envelope-top"></div>
+    <div class="letter">
+      <p class="eyebrow">A letter I hope you keep</p>
+      <h2>Dear Mohit,</h2>
+      <p>Happy Birthday to the person who can make me laugh when I am trying very hard not to. You make ordinary days feel special, and special days feel like stories I never want to stop telling.</p>
+      <p>Thank you for every little thing — the teasing, the hugs, the adventures, the patience, the ridiculous faces, and all the moments in between.</p>
+      <p>I don't need a perfect life. I just want a life with you in it: more journeys, more photographs, more cake, more laughter, and a thousand more reasons to say, <strong>“that's my person.”</strong></p>
+      <p class="signature">Always yours,<br><span>Aastha ♡</span></p>
+    </div>
+    <button class="open-letter" id="openLetter">Open my letter 💌</button>
+  </div>
+</section>
+
+<section class="section quiz">
+  <div class="section-head"><span>03</span><h2>One very important test</h2><p>There is only one correct answer. Choose wisely. 😌</p></div>
+  <div class="quiz-card">
+    <div class="question" id="question">What is Mohit's most powerful superpower?</div>
+    <div class="answers" id="answers">
+      <button>Looking handsome</button><button>Making Aastha laugh</button><button>Eating the last bite</button><button>All of the above</button>
+    </div>
+    <div class="quiz-result" id="quizResult"></div>
+  </div>
+</section>
+
+<section id="surprise" class="section surprise">
+  <div class="cake-wrap">
+    <div class="sparkles">✦ ✧ ✦</div>
+    <div class="cake">🎂</div>
+    <h2>Make a wish, birthday boy.</h2>
+    <p>Tap the cake to light it up — and yes, I already know my wish.</p>
+    <button class="btn primary" id="cakeBtn">Light the candles ✨</button>
+  </div>
+</section>
+
+<section class="final section">
+  <div class="final-bears">🤎 🧸 🤎</div>
+  <p class="eyebrow">the end... or just the beginning</p>
+  <h2>Happy Birthday, my favourite human. ♡</h2>
+  <p>May this year bring you everything you deserve — and may I get to be there for all of it.</p>
+  <button class="btn ghost" id="againBtn">Replay the magic ↻</button>
+</section>
+</main>
+
+<div class="lightbox" id="lightbox"><button id="closeLightbox">×</button><img id="lightboxImg" alt=""></div>
+<div class="toast" id="toast"></div>
+<audio id="song" src="assets/birthday-song.mp3" preload="metadata"></audio>
+<script src="script.js"></script>
+</body>
+</html>
